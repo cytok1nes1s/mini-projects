@@ -8,13 +8,14 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-amber-300: oklch(87.9% 0.169 91.605);
-    --color-amber-500: oklch(76.9% 0.188 70.08);
+    --color-red-200: oklch(88.5% 0.062 18.334);
+    --color-amber-200: oklch(92.4% 0.12 95.746);
+    --color-amber-400: oklch(82.8% 0.189 84.429);
+    --color-amber-600: oklch(66.6% 0.179 58.318);
     --color-gray-50: oklch(98.5% 0.002 247.839);
     --color-gray-700: oklch(37.3% 0.034 259.733);
     --color-gray-800: oklch(27.8% 0.033 256.848);
     --color-gray-900: oklch(21% 0.034 264.665);
-    --color-black: #000;
     --spacing: 0.25rem;
     --text-sm: 0.875rem;
     --text-sm--line-height: calc(1.25 / 0.875);
@@ -33,6 +34,7 @@
     --radius-4xl: 2rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
+    --font-poppins: "Poppins", sans-serif;
     --font-inter: "Inter", sans-serif;
     --color-gray-gray-50: #fafafa;
     --color-gray-gray-300: #e2e8f0;
@@ -326,17 +328,41 @@
   .mt-auto {
     margin-top: auto;
   }
+  .mr-17 {
+    margin-right: calc(var(--spacing) * 17);
+  }
+  .mr-17\.5 {
+    margin-right: calc(var(--spacing) * 17.5);
+  }
   .mr-19 {
     margin-right: calc(var(--spacing) * 19);
   }
   .mr-19\.5 {
     margin-right: calc(var(--spacing) * 19.5);
   }
+  .mr-21 {
+    margin-right: calc(var(--spacing) * 21);
+  }
+  .mr-21\.75 {
+    margin-right: calc(var(--spacing) * 21.75);
+  }
   .mr-auto {
     margin-right: auto;
   }
+  .mb-4 {
+    margin-bottom: calc(var(--spacing) * 4);
+  }
+  .mb-4\.5 {
+    margin-bottom: calc(var(--spacing) * 4.5);
+  }
+  .mb-4\.75 {
+    margin-bottom: calc(var(--spacing) * 4.75);
+  }
   .mb-5 {
     margin-bottom: calc(var(--spacing) * 5);
+  }
+  .mb-6 {
+    margin-bottom: calc(var(--spacing) * 6);
   }
   .mb-7 {
     margin-bottom: calc(var(--spacing) * 7);
@@ -361,6 +387,42 @@
   }
   .mb-20 {
     margin-bottom: calc(var(--spacing) * 20);
+  }
+  .mb-\[16\.7px\] {
+    margin-bottom: 16.7px;
+  }
+  .mb-\[16\.8px\] {
+    margin-bottom: 16.8px;
+  }
+  .mb-\[16\.9px\] {
+    margin-bottom: 16.9px;
+  }
+  .mb-\[16\.px\] {
+    margin-bottom: 16.px;
+  }
+  .mb-\[16px\] {
+    margin-bottom: 16px;
+  }
+  .mb-\[17\.2px\] {
+    margin-bottom: 17.2px;
+  }
+  .mb-\[17\.5px\] {
+    margin-bottom: 17.5px;
+  }
+  .mb-\[17\.7px\] {
+    margin-bottom: 17.7px;
+  }
+  .mb-\[17\.8px\] {
+    margin-bottom: 17.8px;
+  }
+  .mb-\[17\.px\] {
+    margin-bottom: 17.px;
+  }
+  .mb-\[17px\] {
+    margin-bottom: 17px;
+  }
+  .mb-\[18px\] {
+    margin-bottom: 18px;
   }
   .ml-0 {
     margin-left: 0px;
@@ -410,6 +472,12 @@
   .h-6\.75 {
     height: calc(var(--spacing) * 6.75);
   }
+  .h-8 {
+    height: calc(var(--spacing) * 8);
+  }
+  .h-8\.5 {
+    height: calc(var(--spacing) * 8.5);
+  }
   .h-11 {
     height: calc(var(--spacing) * 11);
   }
@@ -428,6 +496,12 @@
   .h-27 {
     height: calc(var(--spacing) * 27);
   }
+  .h-50 {
+    height: calc(var(--spacing) * 50);
+  }
+  .h-50\.5 {
+    height: calc(var(--spacing) * 50.5);
+  }
   .h-71 {
     height: calc(var(--spacing) * 71);
   }
@@ -439,6 +513,9 @@
   }
   .h-73\.5 {
     height: calc(var(--spacing) * 73.5);
+  }
+  .h-73\.25 {
+    height: calc(var(--spacing) * 73.25);
   }
   .h-78 {
     height: calc(var(--spacing) * 78);
@@ -476,8 +553,14 @@
   .h-180\.5 {
     height: calc(var(--spacing) * 180.5);
   }
-  .h-\[202px\] {
-    height: 202px;
+  .h-\[2\] {
+    height: 2;
+  }
+  .h-\[34px\] {
+    height: 34px;
+  }
+  .h-\[294px\] {
+    height: 294px;
   }
   .w-3 {
     width: calc(var(--spacing) * 3);
@@ -496,6 +579,12 @@
   }
   .w-6\.75 {
     width: calc(var(--spacing) * 6.75);
+  }
+  .w-8 {
+    width: calc(var(--spacing) * 8);
+  }
+  .w-8\.5 {
+    width: calc(var(--spacing) * 8.5);
   }
   .w-14 {
     width: calc(var(--spacing) * 14);
@@ -518,14 +607,29 @@
   .w-27\.75 {
     width: calc(var(--spacing) * 27.75);
   }
+  .w-33 {
+    width: calc(var(--spacing) * 33);
+  }
+  .w-33\.25 {
+    width: calc(var(--spacing) * 33.25);
+  }
   .w-41 {
     width: calc(var(--spacing) * 41);
+  }
+  .w-46 {
+    width: calc(var(--spacing) * 46);
   }
   .w-63 {
     width: calc(var(--spacing) * 63);
   }
   .w-63\.5 {
     width: calc(var(--spacing) * 63.5);
+  }
+  .w-76 {
+    width: calc(var(--spacing) * 76);
+  }
+  .w-76\.5 {
+    width: calc(var(--spacing) * 76.5);
   }
   .w-83 {
     width: calc(var(--spacing) * 83);
@@ -566,8 +670,11 @@
   .w-307\.5 {
     width: calc(var(--spacing) * 307.5);
   }
-  .w-\[133px\] {
-    width: 133px;
+  .w-\[1\] {
+    width: 1;
+  }
+  .w-\[184px\] {
+    width: 184px;
   }
   .w-full {
     width: 100%;
@@ -611,14 +718,14 @@
   .resize {
     resize: both;
   }
-  .grid-cols-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
   .grid-cols-\[531px_748px\] {
     grid-template-columns: 531px 748px;
   }
   .flex-col {
     flex-direction: column;
+  }
+  .place-items-center {
+    place-items: center;
   }
   .items-center {
     align-items: center;
@@ -628,6 +735,9 @@
   }
   .justify-center {
     justify-content: center;
+  }
+  .justify-end {
+    justify-content: flex-end;
   }
   .gap-1 {
     gap: var(--spacing);
@@ -644,23 +754,14 @@
   .gap-3\.75 {
     gap: calc(var(--spacing) * 3.75);
   }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
   .gap-10 {
     gap: calc(var(--spacing) * 10);
   }
   .gap-15 {
     gap: calc(var(--spacing) * 15);
-  }
-  .gap-x-\[30\] {
-    column-gap: 30;
-  }
-  .gap-x-\[30px\] {
-    column-gap: 30px;
-  }
-  .gap-x-\[130px\] {
-    column-gap: 130px;
-  }
-  .gap-x-\[230px\] {
-    column-gap: 230px;
   }
   .self-end {
     align-self: flex-end;
@@ -675,6 +776,9 @@
     border: 1px solid transparent;
     border-radius: 999px;
     background: linear-gradient(var(--color-gray-gray-50), var(--color-gray-gray-50)) padding-box, var(--gradient-primary-bg) border-box;
+  }
+  .rounded {
+    border-radius: 0.25rem;
   }
   .rounded-\[5px\] {
     border-radius: 5px;
@@ -719,8 +823,14 @@
   .bg-\[\#FFF4F4\] {
     background-color: #FFF4F4;
   }
-  .bg-amber-500 {
-    background-color: var(--color-amber-500);
+  .bg-amber-200 {
+    background-color: var(--color-amber-200);
+  }
+  .bg-amber-400 {
+    background-color: var(--color-amber-400);
+  }
+  .bg-amber-600 {
+    background-color: var(--color-amber-600);
   }
   .bg-brand-primary-bg {
     background-color: var(--color-brand-primary-bg);
@@ -730,6 +840,12 @@
   }
   .bg-gray-gray-300 {
     background-color: var(--color-gray-gray-300);
+  }
+  .bg-gray-gray-900 {
+    background-color: var(--color-gray-gray-900);
+  }
+  .bg-red-200 {
+    background-color: var(--color-red-200);
   }
   .bg-shade-light-background {
     background-color: var(--color-shade-light-background);
@@ -830,6 +946,12 @@
   .pr-29\.25 {
     padding-right: calc(var(--spacing) * 29.25);
   }
+  .pb-10 {
+    padding-bottom: calc(var(--spacing) * 10);
+  }
+  .pb-10\.5 {
+    padding-bottom: calc(var(--spacing) * 10.5);
+  }
   .pb-14 {
     padding-bottom: calc(var(--spacing) * 14);
   }
@@ -859,6 +981,28 @@
   }
   .text-center {
     text-align: center;
+  }
+  .text-footer-sm {
+    font-family: var(--font-inter);
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+    --tw-leading: 10px;
+    line-height: 10px;
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    --tw-tracking: -0.005em;
+    letter-spacing: -0.005em;
+  }
+  .text-headings-h5 {
+    font-family: var(--font-inter);
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+    --tw-leading: normal;
+    line-height: normal;
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+    --tw-tracking: -0.005em;
+    letter-spacing: -0.005em;
   }
   .text-btn-lg {
     font-family: var(--font-inter);
@@ -921,6 +1065,14 @@
     line-height: calc(var(--spacing) * 17.75);
     --tw-font-weight: var(--font-weight-extrabold);
     font-weight: var(--font-weight-extrabold);
+  }
+  .text-footer-links {
+    font-family: var(--font-poppins);
+    font-size: 16px;
+    --tw-leading: 38px;
+    line-height: 38px;
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
   }
   .text-headings-h2 {
     font-family: var(--font-inter);
@@ -994,8 +1146,60 @@
   .underline {
     text-decoration-line: underline;
   }
+  .shadow-\[0_4px_14\] {
+    --tw-shadow: 0 4px 14 var(--tw-shadow-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_4px_14px\] {
+    --tw-shadow: 0 4px 14px var(--tw-shadow-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_4px_14px_0\] {
+    --tw-shadow: 0 4px 14px 0 var(--tw-shadow-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_4px_14px_0_\] {
+    --tw-shadow: 0 4px 14px 0 var(--tw-shadow-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_4px_14px_0_rgba\(0\)\] {
+    --tw-shadow: 0 4px 14px 0 var(--tw-shadow-color, rgba(0));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_4px_14px_0_rgba\(0\,0\,0\,\)\] {
+    --tw-shadow: 0 4px 14px 0 var(--tw-shadow-color, rgba(0,0,0,));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_4px_14px_0_rgba\(0\,0\,0\,0\)\] {
+    --tw-shadow: 0 4px 14px 0 var(--tw-shadow-color, rgba(0,0,0,0));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_4px_14px_0_rgba\(0\,0\,0\,0\.15\)\] {
+    --tw-shadow: 0 4px 14px 0 var(--tw-shadow-color, rgba(0,0,0,0.15));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_4px_14px_0_rgba\] {
+    --tw-shadow: 0 4px 14px 0 var(--tw-shadow-color, rgba);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
   .shadow-\[0_4px_40px_0_rgba\(0\,0\,0\,0\.1\)\] {
     --tw-shadow: 0 4px 40px 0 var(--tw-shadow-color, rgba(0,0,0,0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_14\] {
+    --tw-shadow: 0 14 var(--tw-shadow-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_14px\] {
+    --tw-shadow: 0 14px var(--tw-shadow-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-btn {
+    --tw-shadow: 0 4px 49px 0 var(--tw-shadow-color, rgba(0,0,0,0.15));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-card {
+    --tw-shadow: 0 4px 30px 0 var(--tw-shadow-color, rgba(0,0,0,0.10));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
   .shadow-card-light {
@@ -1019,6 +1223,14 @@
   src: url("/fonts/InterVariable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 @layer base {
   html {

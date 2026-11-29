@@ -5,11 +5,21 @@
     src: url("/fonts/InterVariable.woff2") format("woff2");
     font-weight: 100 900;
     font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("/fonts/Poppins-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 
 @theme {
     /* Цвета */
 
+    --font-poppins: "Poppins", sans-serif;
     --font-inter: "Inter", sans-serif;
     --color-gray-gray-50: #fafafa;
     --color-gray-gray-100: #f7fafc;
@@ -57,7 +67,9 @@
 
     /* Тени */
 
+    --shadow-card: 0 4px 30px 0 rgba(0,0,0,0.10);
     --shadow-card-light: 0 4px 30px 0 rgba(0,0,0,0.05);
+    --shadow-btn: 0 4px 49px 0 rgba(0,0,0,0.15);
 }
 
 /* Шрифты */
@@ -102,12 +114,24 @@
     @apply font-inter text-xl font-semibold leading-[136.5%];
 }
 
+@utility text-headings-h5 {
+    @apply font-inter text-lg font-bold leading-[normal] tracking-[-0.005em]; 
+}
+
 @utility text-paragraphs-default {
     @apply font-inter text-sm font-normal leading-[162%]
 }
 
 @utility text-paragraphs-para-1 {
     @apply font-inter text-lg font-normal leading-7.5;
+}
+
+@utility text-footer-links {
+    @apply font-poppins text-[16px] font-normal leading-[38px];
+}
+
+@utility text-footer-sm {
+    @apply font-inter text-sm font-normal leading-[10px] tracking-[-0.005em];
 }
 
 /* Границы */

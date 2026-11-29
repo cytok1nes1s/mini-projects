@@ -45,7 +45,7 @@
                                 <p class="mt-7 text-default-lg text-gray-700">We help build and manage a team of world-class developers 
                                     <br> 
                                     to bring your vision to life</p>
-                                <button class="mr-auto mt-14.25 py-3.75 px-7.25 bg-brand-primary-bg text-gray-50 rounded-[5px]">Let's get started!</button>
+                                <button class="mr-auto mt-14.25 py-3.75 px-7.25 bg-brand-primary-bg text-gray-50 rounded-[5px] shadow-btn">Let's get started!</button>
                             </div>
                         </div>
                     </div>
@@ -61,7 +61,7 @@
             <div class="flex flex-col items-center h-150 pt-11.5 pb-14.25 bg-shade-light-background relative overflow-x-clip">
                 <h2 class="text-headings-h2 text-gray-900 text-center">Services we offer</h2>
                 <ul id="service-cards" class="flex justify-center gap-10 mt-15.75">
-                    <li class="service-card h-71.75 w-83.25 rounded-[7px] bg-gray-gray-50 shadow-card-light px-4.25 py-8.25 shrink-0">
+                    <li class="service-card-1 h-71.75 w-83.25 rounded-[7px] bg-gray-gray-50 shadow-card-light px-4.25 py-8.25 shrink-0">
                         <div class="card-content">
                             <div class="h-14.5 w-14.5 border border-gradient-primary-circle relative">
                                 <img src="./images/Mobile_app_perspective_matte.svg" alt="" class="absolute top-1/2 left-1/2 -translate-1/2">
@@ -74,7 +74,7 @@
                             </p>
                         </div>
                     </li> 
-                    <li class="service-card h-71.75 w-83.25 rounded-[7px] bg-gray-gray-50 shadow-card-light px-4.25 py-8.25 shrink-0">
+                    <li class="service-card-2 h-71.75 w-83.25 rounded-[7px] bg-gray-gray-50 shadow-card-light px-4.25 py-8.25 shrink-0">
                         <div class="card-content">
                             <div class="h-14.5 w-14.5 border border-gradient-primary-circle relative">
                                 <img src="./images/Mobile_app_perspective_matte.svg" alt="" class="absolute top-1/2 left-1/2 -translate-1/2">
@@ -87,7 +87,7 @@
                             </p>
                         </div>
                     </li>
-                    <li class="service-card h-71.75 w-83.25 rounded-[7px] bg-gray-gray-50 shadow-card-light border border-solid border-gradient-primary mt-8.75 py-[38.5px] px-4 shrink-0">
+                    <li class="service-card-3 h-71.75 w-83.25 rounded-[7px] bg-gray-gray-50 shadow-card border border-solid border-gradient-primary mt-8.75 py-[38.5px] px-4 shrink-0">
                         <div class="card-content">
                             <div class="h-14.5 w-14.5 border-gradient-primary-circle relative">
                                 <img src="./images/Code_perspective_matte-1.svg" alt="" class="absolute top-1/2 left-1/2 -translate-1/2">
@@ -100,7 +100,7 @@
                             </p>
                         </div>
                     </li>
-                    <li class="service-card h-71.75 w-83.25 rounded-[7px] bg-gray-gray-50 shadow-card-light px-4.25 py-8.25 shrink-0">
+                    <li class="service-card-4 h-71.75 w-83.25 rounded-[7px] bg-gray-gray-50 shadow-card-light px-4.25 py-8.25 shrink-0">
                         <div class="card-content">
                             <div class="h-14.5 w-14.5 border border-gradient-primary-circle relative">
                                 <img src="./images/Dashboard_perspective_matte.svg" alt="" class="absolute top-1/2 left-1/2 -translate-1/2">
@@ -113,7 +113,7 @@
                             </p>
                         </div>
                     </li>
-                    <li class="service-card h-71.75 w-83.25 rounded-[7px] bg-gray-gray-50 shadow-card-light px-4.25 py-8.25 shrink-0">
+                    <li class="service-card-5 h-71.75 w-83.25 rounded-[7px] bg-gray-gray-50 shadow-card-light px-4.25 py-8.25 shrink-0">
                         <div class="card-content">
                             <div class="h-14.5 w-14.5 border border-gradient-primary-circle relative">
                                 <img src="./images/Code_perspective_matte-1.svg" alt="" class="absolute top-1/2 left-1/2 -translate-1/2">
@@ -272,17 +272,17 @@
             </div>
          </section>
     </main>
-    <footer class="max-w-360 mx-auto">
+    <footer class="max-w-360 mx-auto pb-10.5 bg-gray-gray-50">
         <div class="pt-8.5 pb-20.25 px-26.25">
-            <div class="grid grid-cols-4 gap-x-[230px] w-307.5 h-73.5">
-                <div class="first-column w-93 h-[202px] mr-19.5 bg-amber-500">
+            <div class="flex w-307.5 h-73.5">
+                <div class="first-column w-93 h-50.5 mr-19.5">
                     <img class="-mt-px" src="./images/footer-logo.svg" alt="Logo">
                     <p class="mt-3.5 mb-8.5 text-paragraphs-para-1 text-gray-gray-600">Lorem Ipsum is simply dummy text of the printing and typesetting industry. </p>
                     <img src="./images/google-page-speed.svg" alt="Google PageSpeed Insights badge showing a perfect score of 100">
                 </div>
-                <div class="second-column w-[133px]">
-                    <h4>Links</h4>
-                    <ul>
+                <div class="second-column w-33.25 h-73.25 mr-21.75">
+                    <h4 class="mb-5 text-headings-h5 text-gray-gray-700">Links</h4>
+                    <ul class="text-footer-links text-gray-gray-600">
                         <li>About Us</li>
                         <li>Services</li>
                         <li>Case Studies</li>
@@ -292,12 +292,39 @@
                         <li>Areas We Serve</li>
                     </ul>
                 </div>
-                <div class="third-column"></div>
-                <div class="fourth-column"></div>
+                <div class="third-column w-76.5 mr-17.5">
+                    <p class="mb-6 text-headings-h5 text-gray-gray-700">Contact us</p>
+                    <p class="mb-4 text-paragraphs-para-1 text-gray-gray-600">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <p class="text-paragraphs-para-1 text-gray-gray-600">+908 89097 890</p>
+                </div>
+                <div class="fourth-column w-46 h-73.5 flex flex-col justify-end">
+                    <div class="flex gap-4 h-8.5"> 
+                        <div class="circle-1 w-8.5 rounded-full bg-gray-gray-50 grid place-items-center shadow-[0_4px_14px_0_rgba(0,0,0,0.15)]">
+                            <a href="#">
+                                <img src="./images/facebook.svg" alt="Facebook link">
+                            </a>
+                        </div>
+                        <div class="circle-2 w-8.5 rounded-full bg-gray-gray-50 grid place-items-center shadow-[0_4px_14px_0_rgba(0,0,0,0.15)]">
+                            <a href="#">
+                                <img src="./images/instagram.svg" alt="Instagram link">
+                            </a>
+                        </div>
+                        <div class="circle-3 w-8.5 rounded-full bg-gray-gray-50 grid place-items-center shadow-[0_4px_14px_0_rgba(0,0,0,0.15)]">
+                            <a href="#">
+                                <img src="./images/twitter.svg" alt="Twitter link">
+                            </a>
+                        </div>
+                        <div class="circle-4 w-8.5 rounded-full bg-gray-gray-50 grid place-items-center shadow-[0_4px_14px_0_rgba(0,0,0,0.15)]">
+                            <a href="#">
+                                <img src="./images/linkedin.svg" alt="Linkedin link">
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-        <hr>
-        <h4 class="text-center mt-[34.7px]">© 2023 Copyright by Agency Solutions. All rights reserved.</h4>
+        <hr class="border-gray-gray-400">
+        <p class="text-center mt-[34.7px] text-footer-sm text-gray-gray-700">© 2023 Copyright by Agency Solutions. All rights reserved.</p>
     </footer>
 </body>
 </html>
