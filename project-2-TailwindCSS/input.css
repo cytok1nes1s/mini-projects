@@ -2,7 +2,7 @@
 
 @font-face {
     font-family: "Inter";
-    src: url("/fonts/InterVariable.woff2") format("woff2");
+    src: url("../fonts/InterVariable.woff2") format("woff2");
     font-weight: 100 900;
     font-style: normal;
     font-display: swap;
@@ -10,7 +10,7 @@
 
 @font-face {
     font-family: "Poppins";
-    src: url("/fonts/Poppins-Regular.ttf") format("truetype");
+    src: url("../fonts/Poppins-Regular.ttf") format("truetype");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -127,11 +127,11 @@
 }
 
 @utility text-footer-links {
-    @apply font-poppins text-[16px] font-normal leading-[38px];
+    @apply font-poppins text-[16px] font-normal leading-9.5;
 }
 
 @utility text-footer-sm {
-    @apply font-inter text-sm font-normal leading-[10px] tracking-[-0.005em];
+    @apply font-inter text-sm font-normal leading-2.5 tracking-[-0.005em];
 }
 
 /* Границы */
